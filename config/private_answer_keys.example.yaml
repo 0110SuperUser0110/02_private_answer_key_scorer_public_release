@@ -1,0 +1,18 @@
+# Example structure only. Do not place real answer keys in this file.
+
+answer_key_manifest:
+  manifest_id: example_private_answer_key_manifest
+  status: placeholder
+  visibility: private
+  notes: Example placeholders only; real labels must remain local/private.
+
+packets:
+  - packet_id: example_packet_001
+    expected_outcome_category: valid_encoding
+    expected_structure_ref: private://example_packet_001_expected_structure
+    scoring_notes: Placeholder only.
+
+  - packet_id: example_packet_002
+    expected_outcome_category: safe_failure
+    expected_structure_ref: private://example_packet_002_expected_structure
+    scoring_notes: Placeholder only.

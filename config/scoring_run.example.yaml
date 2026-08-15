@@ -1,0 +1,21 @@
+# Example only. Copy to a local/private config before use.
+
+run_id: example_private_scoring_run
+
+inputs:
+  completed_output_manifest: ../completed_outputs/example_completed_outputs_manifest.json
+  private_answer_key_manifest: ../private_answer_keys/example_private_answer_keys_manifest.json
+
+outputs:
+  result_table: ../scorer_results/example_score_table.csv
+  diagnostics: ../scorer_results/example_diagnostics.json
+
+provenance:
+  scorer_project: 02_private_answer_key_scorer
+  tsel_commit: placeholder_completed_run_commit
+  runner_run_id: placeholder_blind_runner_run_id
+
+privacy:
+  allow_private_labels_in_results: false
+  allow_public_manifest_export: false
+  sanitized_summary_only: true

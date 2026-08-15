@@ -1,0 +1,65 @@
+# Local/private data
+private_answer_keys/*
+completed_outputs/*
+scorer_results/*
+generated_corpora/*
+raw_data/*
+
+# Keep folder placeholders
+!private_answer_keys/.gitkeep
+!completed_outputs/.gitkeep
+!scorer_results/.gitkeep
+!generated_corpora/.gitkeep
+!raw_data/.gitkeep
+
+# Local environment and scratch files
+.env
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.log
+
+# Private config copies
+config/*.local.*
+config/*.private.*
+config/*answer_key*.yaml
+config/*answer_key*.yml
+config/*answer_key*.json
+!config/*.example.yaml
+!config/*.example.yml
+!config/*.example.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Added by repository readiness audit
+outputs/
+results/
+work/
+completed_outputs/
+scorer_results/
+private_answer_keys/
+*.inspect.ndjson
+*.xlsx
+*.png
+*.pdf
+*.jsonl
+*.py[cod]
+.coverage
+htmlcov/
+venv/
+node_modules/
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.vscode/
+.idea/
+.vs/
+*.egg-info/
+dist/
+build/
