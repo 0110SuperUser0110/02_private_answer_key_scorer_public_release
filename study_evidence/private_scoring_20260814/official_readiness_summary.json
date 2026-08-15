@@ -1,0 +1,16 @@
+{
+  "failed": 0,
+  "generated_at_utc": "2026-08-14T20:47:55+00:00",
+  "packet_count": 90,
+  "pass_rate": 1.0,
+  "passed": 90,
+  "provenance": {
+    "run_id": null,
+    "runner_name": null,
+    "runner_version": null,
+    "scorer_contract_version": "private-answer-key-scorer/v1",
+    "tsel_commit": null
+  },
+  "sanitized": true,
+  "scorer_contract_version": "private-answer-key-scorer/v1"
+}

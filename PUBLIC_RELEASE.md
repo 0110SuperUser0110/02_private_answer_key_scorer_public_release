@@ -1,6 +1,6 @@
 # Sanitized Public Research Snapshot
 
-This repository is a clean public snapshot of the research project `02_private_answer_key_scorer` at source commit `f8a13ecba21c02af150fdf97ec542f78b62ee56a`. It contains one public release commit and does not expose the private development history.
+This repository began as a clean public snapshot of the research project `02_private_answer_key_scorer` at source commit `f8a13ecba21c02af150fdf97ec542f78b62ee56a`. Its public history does not expose the private development history. A later public commit adds the scorer's sanitized aggregate result under `study_evidence/`.
 
 No private answer keys or completed private score rows are included; only code, contracts, examples, and sanitized tests are published.
 
